@@ -2,7 +2,7 @@
 #include <stdio.h>
 #include <memory.h>
 
-//
+/*
 
 #define _CRT_SECURE_NO_WARNINGS
 
@@ -132,7 +132,7 @@ void ptrDemo() {
 	int arr[] = { 1,2,3,4,5 }; // int* const arr
 	int* ptr = arr;
 
-	int** ptr = malloc(sizeof(int*));
+	int** ptr = malloc(sizeof(int**));
 
 	for (int i = 0; i < 5; i++) {
 		*(ptr + i) = malloc(sizeof(int));
@@ -166,3 +166,4 @@ int main() {
 	
 	return 0;
 }
+*/
